@@ -45,6 +45,6 @@ Not intended for commercial use.
 
 ```md
 - screenshot1
-<img src="screenshots/screen1.png" width="300">
+<img src="https://raw.githubusercontent.com/dragonsinobi12/Lab-1-Native-Mobile-Application/e1d84995aab0be42ee83f88031e249697c324fc6/screenshots/screen1.png" alt="Screen 1" width="600" />
 - screenshot2
-<img src="screenshots/screen2.png" width="300">
+<img src="https://raw.githubusercontent.com/dragonsinobi12/Lab-1-Native-Mobile-Application/e1d84995aab0be42ee83f88031e249697c324fc6/screenshots/screen2.png" alt="Screen 1" width="600" />
