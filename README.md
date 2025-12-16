@@ -45,6 +45,6 @@ Not intended for commercial use.
 
 ```md
 - screenshot1
-![Application Screenshot](screenshots/image1.png)
+<img src="screenshots/image1.png" width="250">
 - screenshot2
-![Application Screenshot](screenshots/image2.png)
+<img src="screenshots/image2.png" width="250">
