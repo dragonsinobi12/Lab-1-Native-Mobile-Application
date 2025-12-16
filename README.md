@@ -43,7 +43,6 @@ Not intended for commercial use.
 
 👤 Author
 
-```md
 - screenshot1
 <img src="https://raw.githubusercontent.com/dragonsinobi12/Lab-1-Native-Mobile-Application/e1d84995aab0be42ee83f88031e249697c324fc6/screenshots/screen1.png" alt="Screen 1" width="600" />
 - screenshot2
